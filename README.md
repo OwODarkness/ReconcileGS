@@ -1,5 +1,4 @@
 
-https://github.com/user-attachments/assets/51d78ba5-1907-4cc7-a204-6dee361ecf10
 # ReconcileGS
 
 This is the official implementation of ReconcileGS.
