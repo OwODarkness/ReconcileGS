@@ -1,3 +1,5 @@
+
+https://github.com/user-attachments/assets/51d78ba5-1907-4cc7-a204-6dee361ecf10
 # ReconcileGS
 
 This is the official implementation of ReconcileGS.
@@ -6,11 +8,14 @@ This is the official implementation of ReconcileGS.
 
 ## Rendering comparisons
 
-Click a preview to open its video.
 
-| SmallCity | Alameda |
-| --- | --- |
-| [![SmallCity rendering comparison](resouces/SmallCity_comparison_2x2.jpg)](resouces/SmallCity_comparison_2x2.mp4) | [![Alameda rendering comparison](resouces/Alameda_comparison_2x2.jpg)](resouces/Alameda_comparison_2x2.mp4) |
+
+https://github.com/user-attachments/assets/9ac1d89d-a109-4fec-9ab8-1a5bfd8e77c0
+
+
+
+https://github.com/user-attachments/assets/f46d3f52-8806-4637-a5b6-cd52f58c646a
+
 
 ## System requirements
 
