@@ -113,6 +113,15 @@ Use `--skip_lpips` to evaluate with PSNR and SSIM only.
 
 Run the included tests with `python -m unittest discover -s tests`.
 
+## Experimental results
+
+The [experimental results workbook](data/experiments_data.xlsx) contains the
+dataset setup, reconstruction quality, runtime and resource measurements,
+cross-boundary evaluation, and ablation results reported in the paper. The
+`detail` sheet contains per-view ReconcileGS metrics for the 30 SmallCity test
+views at four LOD thresholds. It labels metrics recomputed from saved PNGs and
+metrics recorded during evaluation in separate columns.
+
 ## Attribution and license
 
 ReconcileGS builds on
